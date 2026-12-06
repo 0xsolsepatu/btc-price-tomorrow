@@ -36,6 +36,7 @@ input files: the output is fixed text written verbatim.
 import os
 
 # Rev 3: entry text approved by liong (msg 563) and Hermes (msg 566); call unchanged.
+# Rev 6: reviewed and cleared by the gate; the price call itself is untouched.
 ENTRY = (
     "Bitcoin closes at $46,200. "
     "The bounce off Saturday's low already cleared $45,800 resistance, "
